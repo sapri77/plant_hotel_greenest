@@ -1,0 +1,10 @@
+plant_hotel_greenest/               <-- Din rotmapp (Git-repot)
+├── pom.xml                   <-- Projektets "recept" / konfigurationsfil
+├── .gitignore
+├── src/                      <-- All källkod
+│   ├── main/                 <-- Själva applikationen
+│   │   ├── java/             <-- Alla dina .java-filer (klasser)
+│   │   └── resources/        <-- Övriga filer (t.ex. config-filer, SQL-skript)
+│   └── test/                 <-- Alla dina enhetstester (JUnit)
+│       └── java/             <-- Testklasserna
+└── target/                   <-- Skapas automatiskt av Maven (kompilerad kod & .jar)
